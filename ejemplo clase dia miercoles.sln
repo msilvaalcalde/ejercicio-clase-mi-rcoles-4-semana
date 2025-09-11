@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36327.8 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ejemplo clase dia miercoles", "ejemplo clase dia miercoles\ejemplo clase dia miercoles.csproj", "{6A75AC61-74D7-4D20-B5F9-A6A0AEB4BA1E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ejercicio2 clase dia miecoles semana 4", "ejercicio2 semana 4\ejercicio2 clase dia miecoles semana 4.csproj", "{76D9DA69-B39F-4548-AA9D-81F1A0B0AFAB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{6A75AC61-74D7-4D20-B5F9-A6A0AEB4BA1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6A75AC61-74D7-4D20-B5F9-A6A0AEB4BA1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6A75AC61-74D7-4D20-B5F9-A6A0AEB4BA1E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76D9DA69-B39F-4548-AA9D-81F1A0B0AFAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76D9DA69-B39F-4548-AA9D-81F1A0B0AFAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76D9DA69-B39F-4548-AA9D-81F1A0B0AFAB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76D9DA69-B39F-4548-AA9D-81F1A0B0AFAB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
